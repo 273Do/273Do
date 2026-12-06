@@ -1,4 +1,6 @@
-= develop + design + piano + experimental creative
+```sh
+curl https://273do.works
+```
 
 <!--START_SECTION:waka-->
 
