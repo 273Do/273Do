@@ -5,18 +5,18 @@ curl https://273do.works
 <!--START_SECTION:waka-->
 
 ```txt
-From: 18 December 2026 - To: 25 December 2026
+From: 19 December 2026 - To: 26 December 2026
 
-Total Time: 4 hrs 12 mins
+Total Time: 2 hrs 26 mins
 
-YAML         1 hr 59 mins          >>>>>>>>>>>>-------------   47.50 %
-Rust         1 hr 41 mins          >>>>>>>>>>---------------   40.43 %
-TOML         11 mins               >------------------------   04.61 %
-TypeScript   6 mins                >------------------------   02.75 %
-JSON         3 mins                -------------------------   01.49 %
-Ezhil        2 mins                -------------------------   00.96 %
-HTML         1 min                 -------------------------   00.79 %
-git ignore   1 min                 -------------------------   00.65 %
+Rust         1 hr 33 mins          >>>>>>>>>>>>>>>>---------   63.51 %
+YAML         34 mins               >>>>>>-------------------   23.54 %
+TypeScript   6 mins                >------------------------   04.73 %
+JSON         3 mins                >------------------------   02.56 %
+Ezhil        2 mins                -------------------------   01.65 %
+HTML         1 min                 -------------------------   01.35 %
+TOML         1 min                 -------------------------   01.35 %
+Assembly     0 secs                -------------------------   00.11 %
 ```
 
 <!--END_SECTION:waka-->
